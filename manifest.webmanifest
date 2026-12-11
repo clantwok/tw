@@ -1,0 +1,37 @@
+{
+  "name": "BACK IN THE DAY TWOK × WarZTH",
+  "short_name": "TWOK",
+  "description": "ศูนย์รวมตารางอันดับล่าบอสโลก ผลจับรางวัล ประกาศข่าวสาร และกฎแคลน BACK IN THE DAY TWOK",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#060711",
+  "theme_color": "#060711",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "อันดับแคลน & รางวัลทุก SS",
+      "short_name": "Rank",
+      "url": "./?tab=rank"
+    },
+    {
+      "name": "โปรไฟล์ & สถิติส่วนตัว",
+      "short_name": "โปรไฟล์",
+      "url": "./?tab=profile"
+    },
+    {
+      "name": "กฎของแคลน TWOK",
+      "short_name": "กฎแคลน",
+      "url": "./?tab=rules"
+    }
+  ]
+}

@@ -3,8 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#14161c" />
-    <title>TWOK · ระบบเช็คชื่อล่าบอส</title>
+    <meta name="theme-color" content="#060711" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TWOK" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./favicon.svg" />
+    <title>BACK IN THE DAY TWOK · WarZTH</title>
+    <meta
+      name="description"
+      content="ศูนย์รวมตารางอันดับล่าบอสโลก ผลจับรางวัล ประกาศข่าวสาร โปรไฟล์สมาชิก และกฎแคลน BACK IN THE DAY TWOK × WarZTH"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BACK IN THE DAY TWOK × WarZTH" />
+    <meta
+      property="og:description"
+      content="ศูนย์รวมตารางอันดับล่าบอสโลก ผลจับรางวัล ประกาศข่าวสาร และกฎแคลน BACK IN THE DAY TWOK"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BACK IN THE DAY TWOK × WarZTH" />
+    <meta
+      name="twitter:description"
+      content="ศูนย์รวมตารางอันดับล่าบอสโลก ผลจับรางวัล ประกาศข่าวสาร และกฎแคลน BACK IN THE DAY TWOK"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('twok_theme');
+          if (t !== 'light' && t !== 'dark') t = 'dark';
+          document.documentElement.dataset.theme = t;
+          document.documentElement.style.colorScheme = t;
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', t === 'light' ? '#eef3fb' : '#060711');
+        } catch (e) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,8 +46,10 @@
       rel="stylesheet"
     />
     <link rel="icon" href="./logo.jpg" />
-    <script type="module" crossorigin src="/tw/assets/index-BA2WYGF8.js"></script>
-    <link rel="stylesheet" crossorigin href="/tw/assets/index-DMiwy-Wm.css">
+    <script type="module" crossorigin src="/tw/assets/index-DMoD7bPG.js"></script>
+    <link rel="modulepreload" crossorigin href="/tw/assets/vendor-react-vnyRqEhf.js">
+    <link rel="modulepreload" crossorigin href="/tw/assets/vendor-motion-LD6hCJ_y.js">
+    <link rel="stylesheet" crossorigin href="/tw/assets/index-CH4OUb9M.css">
   </head>
   <body>
     <div id="root"></div>
